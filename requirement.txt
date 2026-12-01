@@ -1,0 +1,8 @@
+streamlit
+pandas
+plotly
+numpy
+scikit-learn
+SpeechRecognition
+requests
+streamlit-option-menu
